@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Mon porfolio</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+	<header>
+		<div class="header-left">
+			<h2> Ibrahima <strong>SYLLA</strong></h2>
+		</div>
+		<div class="header-right">
+			<nav>
+				<ul class="menu">
+					<li><a href="#accueil">Accueil</a></li>
+					<li><a href="#a_propos">A propos</a></li>
+					<li><a href="#projets">Projets</a></li>
+					<li><a href="#competences">Compétences</a></li>
+					<li><a href="#contacts">Contacts</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+	<div id="container">
+		<div id="accueil">
+			<div class="monprofil-text">
+				<p class="textB">Je suis <strong> Ibrahima SYLLA</strong>, Développeur en devenir passionné par le web et le design !</p>
+				<button class="submit-btn"><a href="#projets">Voir mes projets</a></button>
+			</div>
+			<div class="monprofil-img" id="monprofil-img">
+				<img src="ibs2.png">
+			</div>
+		</div>
+		<div id="a_propos">
+			<h2 class="title"> A propos</h2>
+				<div class="about-content">
+					<div class="about-text">
+						<p>Je m'appelle <strong>Ibrahima SYLLA</strong>, passionné par la création de site wed modernes et interactifs.</p>
+						<p>Je suis <strong>ingénieur</strong> en sécurité informatique et je cherche à développer mes compétences en HTML, CSS et JavaScript.</p>
+						<p>J'adore transformer mes idées en projets concrets et expérimenter avec les nouvelles technologies.</p>
+						<button class="submit-btn">Télécharger mon CV</button>
+					</div>
+					<div class="about-img" id="about-img">
+						<img src="ibs2.png"width="200" height="200">
+					</div>
+				</div>
+		</div>
+		<div id="projets">
+			<h2>Mes projets</h2>
+			<div class="projet-list">
+				<div class="projet-item">
+					<p class="description">Mini jeu en ligne</p>
+					<p class="competences-avec">HTML, CSS, JavaScript</p>
+					<button>Voir le projet</button>
+				</div>
+				<div class="projet-item">
+					<p class="description">Gestion des stocks</p>
+					<p class="competences-avec">HTML, CSS, JavaScript</p>
+					<button>Voir le projet</button>
+				</div>
+				<div class="projet-item">
+					<p class="description">Site covoiturage</p>
+					<p class="competences-avec">PHP, BOOSTRAP, JavaScript</p>
+					<button>Voir le projet</button>
+				</div>
+			</div>
+		</div>
+		<div id="competences">
+			<h2>Compétences</h2>
+			<div class="competences-container">
+				<div class="competences-item">
+					<label>Gestion des projets</label>
+					<div style="background: #ddd; border-radius: 10px;">
+						<div style="background: #65CBE6; width: 80%; height: 20px; text-align: center; color: black;">80%</div>
+					</div>
+					<label>Algorithme</label>
+					<div style="background: #ddd; border-radius: 10px;">
+						<div style="background: #65CBE6; width: 70%; height: 20px; text-align: center; color: black;">70%</div>
+					</div>
+					<label>Base de donées</label>
+					<div style="background: #ddd; border-radius: 10px;">
+						<div style="background: #65CBE6; width: 85%; height: 20px; text-align: center; color: black;">85%</div>
+					</div>
+				</div>
+				<div class="competences-item">
+					<label>HTML</label>
+					<div style="background: #ddd; border-radius: 10px;">
+						<div style="background: #65CBE6; width: 80%; height: 20px; text-align: center; color: black;">80%</div>
+					</div>
+					<label>CSS</label>
+					<div style="background: #ddd; border-radius: 10px;">
+						<div style="background: #65CBE6; width: 70%; height: 20px; text-align: center; color: black;">70%</div>
+					</div>
+					<label>JavaSript</label>
+					<div style="background: #ddd; border-radius: 10px;">
+						<div style="background: #65CBE6; width: 85%; height: 20px; text-align: center; color: black;">85%</div>
+					</div>
+				</div>
+			</div>
+			
+		</div>
+		<div id="contacts">
+			<h2><span>Contacts</span></h2>
+				<h2>Vous avez un <span> projet en tête</span>
+				N'hésitez pas à me <span>Contacter</span></h2>
+				<form>
+            		<div class="ligne">
+						<p class="premier">
+							<label for="form-code"> Nom </label>
+							<input type="text" name="code" id="form-code" />
+						</p>
+						<p class="second">
+							<label for="form-libelle"> Prénom </label>
+							<input type="text" name="libelle" id="form-libelle" />
+						</p>
+					</div>
+
+					<div class="ligneText">
+						<p class="troisieme">
+							<label form="message">Message</label>
+							<textarea name="message" id="message" cols="60" rows="10">	
+							</textarea>
+						</p>
+					</div>
+            		<button type="submit">Envoyer</button>
+        		</form>
+        		<div id="resultat"></div>
+		</div>
+		<footer>
+			<div class="footer-left">
+				Site réalisé par <strong>Ibrahima</strong> avec HTML, CSS, JavaScript
+			</div>
+			<div class="footer-right">
+				Tout droit réserver 2025
+			</div>
+		</footer>
+	</div>
+	<script src="script.js"></script>
+</body>
+</html>

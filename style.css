@@ -1,0 +1,200 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+body{
+	font-family: Arial, sans-serif;
+	line-height: 1.6;
+	text-align: center;
+}
+header, #container, footer {
+	max-width: 1200px;
+	margin: 0 auto;
+	width: 100%;
+	padding-left: 20px;
+	padding-right: 20px;
+}
+header {
+	background-color: black;
+	color: white;
+	display: flex;
+	padding: 20px 0;
+	justify-content: space-between;
+	align-items: center;
+	width: 100%;
+    padding: 20px 0;
+}
+.header-left h2 {
+	margin-left: 20px;
+}
+.header-left h2 strong {
+	color: #65CBE6;
+}
+.menu{
+	display: flex;
+	list-style: none;
+	margin: 20px;
+}
+.menu li a {
+	color: white;
+	text-decoration: none;
+	padding: 10px 15px;
+	transition: 0.3s;
+}
+.menu li:hover a{
+	color: #65CBE6;
+}
+#accueil{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	/*background-color: #ECEEE9;*/
+	text-align: center;
+	padding: 50px 0;
+	width: 100%;
+	font-size: 35px;
+}
+.textB strong{
+	color: #65CBE6;
+}
+button{
+	border: none;
+	outline: none;
+	cursor: pointer;
+	font-size: 25px;
+	font-weight: 400;
+	background-color: #65CBE6;
+	color: white;
+	padding: 8px 14px;
+	margin: 25px 2px;
+	letter-spacing: 5px;
+	text-transform: capitalize;
+	border-radius: 10px;
+}
+#a_propos{
+	background-color: #EBE4E4;
+	padding: 50px 0;
+	width: 100%;
+}
+a {
+	color: white;
+	text-decoration: none;
+}
+p {
+	font-size: 22px;
+}
+.about-content{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 0 50px;
+}
+.about-text{
+	flex: 1;
+	text-align: left;
+	padding-right: 20px;
+}
+.about-text p strong{
+	color: #65CBE6;
+}
+.about-img img {
+	border-radius: 50%;
+	padding-right: 5px;
+}
+#projets{
+	padding: 50px 0;
+}
+.projet-list{
+	display: flex;
+	justify-content: center;
+	gap: 20px;
+	padding: 20px;
+}
+.projet-item{
+	background-color: #EBE4E4;
+	padding: 50px 0;
+	border: 1px solid #ddd;
+	border-radius: 10px;
+	padding: 20px;
+	width: 30%;
+}
+#competences {
+	background-color: #EBE4E4;
+	padding: 50px 0;
+}
+.competences-container{
+	display: flex;
+	justify-content: center;
+	gap: 50px;
+	padding: 20px;
+}
+.competences-item{
+	background-color: white;
+	border-radius: 10px;
+	padding: 20px;
+	width: 40%;
+}
+#contacts{
+	background-color: black;
+	color: white;
+}
+div.ligne {
+	width: 100%; /* Utile uniquement pour IE, pour émuler un contexte de formatage via le HasLayout */
+	overflow: hidden;
+	margin: 10px;
+	padding-left: 180px;
+}
+div.ligne p.premier {
+	width: 45%;
+	float: left;
+}
+div.ligne p.second {
+	margin-left: 40%;
+	padding-right: 30%;
+}
+div.ligne p label {
+	display: block;
+}
+div.ligneText p label{
+	display: flex;
+	justify-content: center;
+	gap: 40px;
+	padding: 20px;
+	
+}
+div.ligne p textarea{
+	width: 100%;
+	height: 200px;
+}
+footer{
+	background-color: white;
+	color: black;
+	display: flex;
+	padding: 20px 0;
+	justify-content: space-between;
+	align-items: center;
+	width: 100%;
+    padding: 20px 0;
+}
+.footer-left{
+	margin-left: 20px;
+}
+.footer-left strong {
+	color: #65CBE6;
+}
+.footer-right{
+	margin-right: 20px;
+}
+#a_propos h2{
+	color: #65CBE6;
+}
+#projets h2{
+	color: #65CBE6;
+}
+#competences h2{
+	color: #65CBE6;
+}
+#contacts h2 span {
+	color: #65CBE6;
+}
